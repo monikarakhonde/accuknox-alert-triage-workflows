@@ -1,0 +1,1 @@
+https://www.figma.com/proto/8Um7cV6gDUuPdarWYAK2Lw/AccuKnox---Smart-Alert-Triage-Workflow?node-id=2-313&t=6gNh7I97Z7mLxP5d-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A154
